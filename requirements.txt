@@ -2,6 +2,7 @@ streamlit
 pandas
 joblib
 plotly
+reportlab
 folium
 streamlit-folium
 streamlit-autorefresh
